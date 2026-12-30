@@ -1,0 +1,6 @@
+id=system-android-update
+name=System Android Update (SAU)
+version=v2.4
+versionCode=24
+author=SAU
+description=Moves updated system apps into /system via TWRP, with checks and rollback. Menu: Termux:Widget SAU (see SAU.txt).
